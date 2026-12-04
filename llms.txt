@@ -10,13 +10,14 @@ Important notes:
 - Public pages are HTML. Dedicated Markdown mirrors for individual posts are not currently published.
 - The author is Cristian Schmitt Nieto, a Senior Consultant at adesso SE based in Germany.
 - Contact address for the blog is blog@schmitt-nieto.com.
-- This file was last reviewed on 2026-09-22.
+- This file was last reviewed on 2026-12-05.
 
 ## Core Pages
 
 - [Home](https://schmitt-nieto.com/): Latest posts and main entry point.
 - [About](https://schmitt-nieto.com/about/): Author background, professional focus, employer journey and certifications.
 - [Azure Local Calculator](https://schmitt-nieto.com/azurelocal-calculator/): One interactive calculator for Azure Local that covers planning checks, CPU sizing with the Azure Local catalog node types, Storage Spaces Direct and external SAN sizing and pricing for L1, L2 and L3 across every deployment type: hyperconverged and single node, rack aware, hyperconverged with external SAN, disaggregated, disconnected operations (ALDO) with its management cluster, multi-rack and small form factor. Includes configuration import from ODIN for Azure Local and a 3D view of the solution.
+- [Azure Local Checklist](https://schmitt-nieto.com/azurelocal-checklist/): Interactive project checklist for Azure Local with 617 items in 15 categories, from inventory and sizing, licensing, hardware, physical and host networking, outbound connectivity, identity and security to deployment, handover, workloads and operations. The reader sets the scope once (deployment type, new platform, migration or in-place upgrade, machines, storage network, identity, outbound path, options and workloads) and sees only the items that apply, in dependency order with priority, phase, owning team and Microsoft Learn sources. Tracks status, owners and due dates in the browser and exports to CSV or PDF. Also published as a blog post.
 - [Privacy Policy](https://schmitt-nieto.com/privacy-policy/): Privacy, analytics and cookie information for the site.
 
 ## Azure Local Series
@@ -58,6 +59,7 @@ Important notes:
 - [AzSHCI](https://github.com/schmittnieto/AzSHCI): Public Azure Local automation repository used by the lab and Terraform articles.
 - [Awesome Azure Local](https://github.com/schmittnieto/awesome-azure-local): Public curated resource list mirrored by the blog article.
 - [Awesome Azure Virtual Desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop): Public curated Azure Virtual Desktop and Windows 365 resource list mirrored by the blog article.
+- [AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist): Source and item data of the Azure Local Checklist, built into one self-contained HTML file.
 - [Blog source repository](https://github.com/schmittnieto/schmittnieto.github.io): Public source for this GitHub Pages site.
 
 ## Optional

@@ -45,6 +45,8 @@ Azurelocal:
       url: /blog/azure-local-troubleshooting/
     - title: "Entra Joined AVD with PowerShell"
       url: /blog/azure-local-avd-entra-join/
+    - title: "Azure Local Checklist"
+      url: /azurelocal-checklist/
 
 Avd:
 - title: Azure Virtual Desktop
