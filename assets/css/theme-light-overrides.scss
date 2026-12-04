@@ -480,3 +480,21 @@ html.light-theme #pricingV2_calcRoot [style*="color:#eaeaea"],
 html.light-theme #pricingV2_calcRoot [style*="color: #eaeaea"] {
   color: #334155 !important;
 }
+
+/* Masthead dropdown (_includes/masthead.html, base styles in main.scss) */
+html.light-theme .greedy-nav .masthead__dropdown-toggle {
+  color: #1f2937;
+}
+
+html.light-theme .greedy-nav .visible-links .masthead__dropdown {
+  background: #ffffff;
+  border-color: #d7dee6;
+  box-shadow: 0 12px 28px rgba(148, 163, 184, 0.2);
+}
+
+html.light-theme .greedy-nav .masthead__dropdown a:hover,
+html.light-theme .greedy-nav .masthead__dropdown a:focus,
+html.light-theme .greedy-nav .hidden-links .masthead__dropdown-toggle:hover {
+  color: #0b63c9;
+  background: #eef2f6;
+}

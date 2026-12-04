@@ -44,7 +44,10 @@ lunr:
 #   nav:  a key in _data/navigation.yml. Links to its first entry, "{count}" in text becomes the number of entries.
 #         start (optional): URL of another entry of that list to link instead, the sidebar order stays as it is.
 #   url:  a plain link.
+#   menu: the title of a navigation.main entry with children (a masthead dropdown such as Tools).
+#         The card lists one link per child, "{count}" in text becomes the number of children.
 # link_label is optional. Defaults: "Start with <first or start entry>" for nav cards, "Open" for url cards.
+#   Menu cards ignore it and use the child titles.
 home_intro:
   enabled: true
   lead: "Hands-on notes on Azure Local, Azure Virtual Desktop and hybrid Azure, written from my lab and customer projects."
@@ -56,10 +59,9 @@ home_intro:
       nav: Avd
       start: /blog/awesome-azure-virtual-desktop/
       text: "{count} guides on AVD, including session hosts on Azure Local and Nerdio Manager."
-    - title: "Azure Local Calculator"
-      url: /azurelocal-calculator/
-      text: "Planning, CPU and storage sizing and pricing for every Azure Local deployment type, with import from ODIN."
-      link_label: "Open the calculator"
+    - title: "Azure Local tools"
+      menu: Tools
+      text: "Size and price every deployment type, then track the prerequisites and dependencies of the project."
 
 # /posts/ archive. Readers can switch between both orders on the page,
 # this sets which one shows first: "published" (year and month of the publish date)
