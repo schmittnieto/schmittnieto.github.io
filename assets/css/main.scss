@@ -743,6 +743,40 @@ $caption-font-family        : $serif;
   color: #60a5fa;
 }
 
+/* Menu card (menu: in home_intro): one link per child of a navigation.main
+   entry, so the card is a div with links instead of a single link */
+.home-intro__card--menu:focus-within {
+  transform: translateY(-2px);
+  border-color: rgba(96, 165, 250, 0.55);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.home-intro__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-intro__links li {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* The padding gives each link a tap target of at least 24px on phones */
+.home-intro__links a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  text-decoration: none;
+}
+
+.home-intro__links a:hover,
+.home-intro__links a:focus {
+  text-decoration: underline;
+}
+
 /* Keep each meta item (date, read time, update) on one line when the row wraps */
 .page__meta-date,
 .page__meta-readtime,
@@ -883,7 +917,8 @@ html.light-theme .home-intro__card {
 }
 
 html.light-theme .home-intro__card:hover,
-html.light-theme .home-intro__card:focus {
+html.light-theme .home-intro__card:focus,
+html.light-theme .home-intro__card--menu:focus-within {
   border-color: #60a5fa;
 }
 
@@ -1082,6 +1117,174 @@ html.light-theme .theme-toggle__thumb {
     display: none;
   }
 }
+
+/* Masthead dropdown (_includes/masthead.html): an entry of navigation.main
+   with children, such as Tools. The list item stays position: static, so the
+   submenu is placed against .greedy-nav (position: relative) and the theme's
+   overflow: hidden on .visible-links doesn't clip it. With left unset the
+   submenu starts below its list item. In the greedy nav overflow menu
+   (.hidden-links) the submenu opens inline. Light theme colors live in
+   theme-light-overrides.scss. */
+.greedy-nav .masthead__dropdown-toggle {
+  position: relative;
+  display: block;
+  margin: 0 1rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #eaeaea;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.greedy-nav .masthead__dropdown-toggle:hover {
+  color: #bbbbbb;
+}
+
+/* Focus ring for keyboard users only, a mouse click shows the open state */
+.greedy-nav .masthead__dropdown-toggle:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Chevron, points up while the submenu is open */
+.greedy-nav .masthead__dropdown-toggle::after {
+  content: "";
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  margin-left: 0.5em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  vertical-align: 0.25em;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease-in-out;
+}
+
+.greedy-nav .masthead__menu-item--dropdown.is-open > .masthead__dropdown-toggle::after {
+  vertical-align: 0.05em;
+  transform: rotate(-135deg);
+}
+
+/* Above the submenu and its hover bridge, which overlaps the lower part of
+   the button. Without this a click there hits the submenu, not the button. */
+.greedy-nav .visible-links .masthead__dropdown-toggle {
+  z-index: 31;
+}
+
+/* Same hover underline as the theme's masthead links */
+.greedy-nav .visible-links .masthead__dropdown-toggle::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 4px;
+  background: #00adb5;
+  transform: scaleX(0);
+  transition: transform 0.2s ease-in-out;
+}
+
+.greedy-nav .visible-links .masthead__dropdown-toggle:hover::before,
+.greedy-nav .visible-links .masthead__menu-item--dropdown.is-open > .masthead__dropdown-toggle::before {
+  transform: scaleX(1);
+}
+
+.greedy-nav .masthead__dropdown {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.greedy-nav .visible-links .masthead__dropdown {
+  position: absolute;
+  top: 100%;
+  z-index: 30;
+  min-width: 13rem;
+  margin-top: 0.5rem;
+  padding: 0.3rem 0;
+  border: 1px solid #51555d;
+  border-radius: 4px;
+  background: #252a34;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+/* Keeps the hover alive while the pointer crosses the gap between the
+   button and the submenu */
+.greedy-nav .visible-links .masthead__dropdown::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 1.5rem;
+}
+
+.greedy-nav .visible-links .masthead__menu-item--dropdown.is-open > .masthead__dropdown {
+  display: block;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .greedy-nav .visible-links .masthead__menu-item--dropdown:hover > .masthead__dropdown {
+    display: block;
+  }
+}
+
+.greedy-nav .visible-links .masthead__dropdown a {
+  margin: 0;
+  padding: 0.5rem 1.1rem;
+  white-space: nowrap;
+}
+
+.greedy-nav .visible-links .masthead__dropdown a::before {
+  display: none;
+}
+
+.greedy-nav .masthead__dropdown a:hover,
+.greedy-nav .masthead__dropdown a:focus {
+  color: #bbbbbb;
+  background: #1a1d24;
+}
+
+/* Overflow menu on narrow screens: the button becomes a row like the other
+   entries and the submenu opens below it, indented */
+.greedy-nav .hidden-links .masthead__dropdown-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  text-align: left;
+}
+
+.greedy-nav .hidden-links .masthead__dropdown-toggle:hover {
+  background: #1a1d24;
+}
+
+.greedy-nav .hidden-links .masthead__menu-item--dropdown.is-open > .masthead__dropdown {
+  display: block;
+}
+
+.greedy-nav .hidden-links .masthead__dropdown li {
+  border-bottom: 0;
+}
+
+.greedy-nav .hidden-links .masthead__dropdown a {
+  padding: 8px 20px 8px 36px;
+  font-size: 1em;
+}
+
+/* Azure Local Checklist embed (_includes/azurelocal-checklist.html).
+   The category and owner line of an item doesn't wrap in the tool, so long
+   pairs run past the screen edge on phones of 360px. */
+#alcl-root .row .meta .own {
+  min-width: 0;
+  white-space: normal;
+}
+
 //#cookieConsent {
 //  position: fixed;
 //  bottom: 0;

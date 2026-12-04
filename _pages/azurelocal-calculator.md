@@ -29,6 +29,8 @@ The calculator is provided as-is and without any warranties. Its results were ch
 
 This tool is intended to **supplement** the official [Microsoft Azure Local Sizer](https://azurelocalsolutions.azure.microsoft.com/#/sizer) and [ODIN for Azure Local](https://azure.github.io/odinforazurelocal/). It aims to provide deeper visibility into specific resource planning areas and to bring planning, sizing and pricing together in one place.
 
+The companion [Azure Local Checklist](/azurelocal-checklist/) covers what a calculator can't: the prerequisites and dependencies that every team works through before and after the deployment.
+
 ## Azure Local Calculator V3
 
 [**Azure Local Calculator**](https://github.com/schmittnieto/AzureLocal-Calculator) is a GitHub-based repository with the source code of the calculator. V3 replaces the three separate V2 calculators (CPU, Storage and Pricing) with a single one: you pick a deployment type once and the nodes, CPU, storage and cost follow from the same inputs.
