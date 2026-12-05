@@ -1277,14 +1277,6 @@ html.light-theme .theme-toggle__thumb {
   font-size: 1em;
 }
 
-/* Azure Local Checklist embed (_includes/azurelocal-checklist.html).
-   The category and owner line of an item doesn't wrap in the tool, so long
-   pairs run past the screen edge on phones of 360px. */
-#alcl-root .row .meta .own {
-  min-width: 0;
-  white-space: normal;
-}
-
 //#cookieConsent {
 //  position: fixed;
 //  bottom: 0;
