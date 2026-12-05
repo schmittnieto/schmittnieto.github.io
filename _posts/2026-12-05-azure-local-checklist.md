@@ -43,7 +43,7 @@ sidebar:
 
 Welcome to a new article on my blog. This time it comes with a tool.
 
-When an Azure Local go-live slips, the deployment itself is rarely the reason. A VLAN isn't trunked on the switches. The firewall still inspects TLS. The OU for the deployment account doesn't exist yet or the machines arrive with old firmware. None of it is hard. The work sits with different teams and the rules sit on dozens of Microsoft Learn pages, so nobody has the whole list in front of them.
+When an Azure Local go-live slips, the deployment itself is rarely the reason. A VLAN isn't trunked on the switches. The firewall still inspects TLS. The hardware was ordered before anyone measured what runs today, so the cluster is too small by the time the migration starts. None of it is hard. The work sits with different teams and the rules sit on dozens of Microsoft Learn pages, so nobody has the whole list in front of them.
 
 I wanted that list in one place, cut down to the project in front of me. That is the **Azure Local Checklist**. You describe what you're building and it hides everything that doesn't apply: a new hyperconverged cluster with the default choices ends up with just under 300 of its 617 items. Each item tells you who owns it, what it waits for and which page the rule comes from.
 
