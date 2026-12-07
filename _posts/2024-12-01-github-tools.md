@@ -2,7 +2,7 @@
 title: "GitHub Tools and Repositories that I use"
 excerpt: "A personal overview of the GitHub tools and Repositories I frequently use as a consultant, sharing insights into various community-driven repositories."
 date: 2024-12-01
-last_modified_at: 2025-01-02
+last_modified_at: 2026-12-07
 categories:
   - Blog
 tags:
@@ -238,6 +238,20 @@ In this section, I'll cover the tools I usually use when carrying out infrastruc
   - **Note**: This tool is easy and intuitive to use. I’m currently testing it for backing up Intune configurations, and so far, it's been great.
   - **LinkedIn**: [in/maxime-guillemin-526618161](https://www.linkedin.com/in/maxime-guillemin-526618161/)
 
+- **jflieben/VFS365**
+  - **GitHub**: [jflieben - VFS365](https://github.com/jflieben/VFS365)
+  - **Type**: Virtual file system that shows OneDrive, Teams and SharePoint libraries as a Windows drive without syncing them.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/jflieben/VFS365?style=plastic)
+  - **Note**: A recent find that I want to test. The use case that interests me most is legacy apps that expect a file path on AVD multi-session hosts, where you don't want to sync whole libraries for every user. It builds on WinFsp and browses with the signed-in user's own permissions. I haven't validated it in production yet.
+  - **LinkedIn**: [in/joslieben](https://www.linkedin.com/in/joslieben/)
+
+- **token2/fido2_bulkenroll_entraid**
+  - **GitHub**: [token2 - fido2_bulkenroll_entraid](https://github.com/token2/fido2_bulkenroll_entraid)
+  - **Type**: PowerShell tool with a GUI for bulk registration of FIDO2 security keys in Entra ID through the FIDO2 provisioning Graph API.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/token2/fido2_bulkenroll_entraid?style=plastic)
+  - **Note**: Another recent find. It takes a CSV of UPNs and provisions one key per user, which can save a lot of time during a passwordless rollout. Before you run it, review the Graph permission it asks for (`UserAuthenticationMethod.ReadWrite.All`) and protect the log file, because it contains the PINs.
+  - **LinkedIn**: Not available
+
 
 ## Azure & Microsoft
 
@@ -397,6 +411,13 @@ In this section, I'll cover the tools I frequently use for Azure and Microsoft t
   - **Note**: As an alternative to John's videos and in a well-organized way, this repository presents all the updates (headlines, not descriptions) regarding Azure services and their respective links.
   - **LinkedIn**: [in/tom-wechsler](https://www.linkedin.com/in/tom-wechsler/)
 
+- **loryanstrant/Microsoft-Rebrand-Registry**
+  - **GitHub**: [loryanstrant - Microsoft-Rebrand-Registry](https://github.com/loryanstrant/Microsoft-Rebrand-Registry)
+  - **Type**: Source of [msrebrandregistry.com](https://www.msrebrandregistry.com), a site that tracks Microsoft product renames.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/loryanstrant/Microsoft-Rebrand-Registry?style=plastic)
+  - **Note**: My reference when old documentation uses a product name that no longer exists and I need the current one. I also contributed to it: my pull request [#14](https://github.com/loryanstrant/Microsoft-Rebrand-Registry/pull/14) added Azure Catalyst with its Azure Migrate history.
+  - **LinkedIn**: [in/loryanstrant](https://www.linkedin.com/in/loryanstrant/)
+
 - **Azure/PSRule.Rules.Azure**
   - **GitHub**: [Azure - PSRule.Rules.Azure](https://github.com/Azure/PSRule.Rules.Azure)
   - **Type**: Rules to validate Azure resources and infrastructure as code (IaC) using PSRule.
@@ -418,10 +439,10 @@ In this section, I'll cover the tools I frequently use for Azure and Microsoft t
   - **Note**: A simple and effective workbook for reducing costs in Azure, as it shows all resources without dependencies that are consuming resources without being used (e.g., unassigned Public IPs).
   - **LinkedIn**: [in/dolev-shor](https://www.linkedin.com/in/dolev-shor/)
 
-- **microsoft/AzureDevOpsDemoGenerator**
-  - **GitHub**: [microsoft - AzureDevOpsDemoGenerator](https://github.com/microsoft/AzureDevOpsDemoGenerator)
-  - **Type**: Helps teams create projects on their Team Services account with pre-populated sample content.
-  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/microsoft/AzureDevOpsDemoGenerator?style=plastic)
+- **microsoft/AzDevOpsDemoGenerator**
+  - **GitHub**: [microsoft - AzDevOpsDemoGenerator](https://github.com/microsoft/AzDevOpsDemoGenerator)
+  - **Type**: Helps teams create projects on their Team Services account with pre-populated sample content. The original repository is no longer available, this archived one holds the same tool.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/microsoft/AzDevOpsDemoGenerator?style=plastic)
   - **Note**: A classic for generating project templates and quickly implementing them in new Azure DevOps projects. If you've worked with CAF (Cloud Adoption Framework), you've probably used this tool without realizing it.
   - **LinkedIn**: [in/akshay-hosur-21400bbb](https://www.linkedin.com/in/akshay-hosur-21400bbb/)
 
@@ -466,6 +487,27 @@ In this section, I'll cover the tools I frequently use for Azure and Microsoft t
   - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/ntdevlabs/tiny11builder?style=plastic)
   - **Note**: Like the **Win11Debloat** repo, this can be used to create optimized images for AVD. For me, a mandatory repository if you need golden images and aren't using Nerdio to manage the environment.
   - **LinkedIn**: [in/karl-wester-ebbinghaus-a41507153](https://www.linkedin.com/in/karl-wester-ebbinghaus-a41507153/)
+
+- **EquiByteCZ/perfmon-next**
+  - **GitHub**: [EquiByteCZ - perfmon-next](https://github.com/EquiByteCZ/perfmon-next)
+  - **Type**: Open-source Windows desktop app to watch performance counters on one machine or across several at once.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/EquiByteCZ/perfmon-next?style=plastic)
+  - **Note**: What caught my eye is comparing live counters from every node of an Azure Local or Hyper-V cluster in one view. You type the cluster name and it adds all the nodes. It is a troubleshooting tool for the moment something is off. For continuous monitoring, see windows_exporter below. On my list to test in the lab.
+  - **LinkedIn**: Not available
+
+- **prometheus-community/windows_exporter**
+  - **GitHub**: [prometheus-community - windows_exporter](https://github.com/prometheus-community/windows_exporter)
+  - **Type**: Prometheus exporter that exposes Windows system and application metrics.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/prometheus-community/windows_exporter?style=plastic)
+  - **Note**: The counterpart to PerfMon Next for ongoing monitoring of Windows hosts with Prometheus and Grafana. It ships collectors for Hyper-V, failover clustering (`mscluster`) and Storage Spaces, so it covers the layers you care about on a cluster.
+  - **LinkedIn**: Not available
+
+- **michelderooij/Get-EventSession**
+  - **GitHub**: [michelderooij - Get-EventSession](https://github.com/michelderooij/Get-EventSession)
+  - **Type**: PowerShell script to list the sessions of Microsoft events such as Ignite and Build and download the available recordings and slides.
+  - **Last Update**: ![Commits](https://img.shields.io/github/last-commit/michelderooij/Get-EventSession?style=plastic)
+  - **Note**: A recent find for catching up after an event, when there are far more sessions than time. You filter by keyword or session code and pull the videos and decks to watch offline. It runs on Windows PowerShell 5.1 and PowerShell 7.
+  - **LinkedIn**: [in/michelderooij](https://www.linkedin.com/in/michelderooij/)
 
 ## Conclusion
 
