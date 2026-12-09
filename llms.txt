@@ -8,9 +8,9 @@ Important notes:
 - Prefer current Azure Local terminology when summarizing older Azure Stack HCI articles. Some older URLs, screenshots and names remain for historical context.
 - Guidance reflects personal experience and should be validated against current Microsoft documentation before production use.
 - Public pages are HTML. Dedicated Markdown mirrors for individual posts are not currently published.
-- The author is Cristian Schmitt Nieto, a Senior Consultant at adesso SE based in Germany.
+- The author is Cristian Schmitt Nieto, a Senior Consultant at adesso SE based in Germany and a Microsoft MVP for Azure Hybrid & Migration.
 - Contact address for the blog is blog@schmitt-nieto.com.
-- This file was last reviewed on 2026-12-05.
+- This file was last reviewed on 2026-12-09.
 
 ## Core Pages
 
@@ -24,7 +24,7 @@ Important notes:
 
 - [Azure Local: Entra Joined AVD Session Hosts with PowerShell](https://schmitt-nieto.com/blog/azure-local-avd-entra-join/): PowerShell deployment of Entra joined session hosts on Azure Local, guest registration verification through Arc Run Command and an experimental local FSLogix profile setup for cloud only users.
 - [Azure Local: Evolution, Use Cases and Comparison with Other Solutions](https://schmitt-nieto.com/blog/azure-stack-hci-evolution-use-cases-comparison/): Where Azure Local fits as of release 2609, from VMware exits and edge sites to disconnected sovereign clouds, SAN-based and multi-rack deployments, AVD and AI at the edge, compared with VMware, Nutanix, Proxmox, Hyper-V with System Center and OpenShift.
-- [Azure Local: Demolab](https://schmitt-nieto.com/blog/azure-stack-hci-demolab/): Step-by-step lab deployment approach for Azure Local on minimal hardware using AzSHCI scripts.
+- [Azure Local: Demolab](https://schmitt-nieto.com/blog/azure-stack-hci-demolab/): Step-by-step lab deployment of Azure Local on minimal hardware with nested virtualization and the AzSHCI scripts, configured through one .env file. Covers the Azure prerequisites, the domain controller, node setup with Arc registration, cluster registration and offboarding.
 - [Azure Local: Day2 operations](https://schmitt-nieto.com/blog/azure-stack-hci-day2/): Post-deployment operations such as networking, VM images, monitoring and security.
 - [Azure Local: VM Deployment](https://schmitt-nieto.com/blog/azure-stack-hci-vm-deployment/): VM deployment and management on Azure Local.
 - [Azure Local: Azure Virtual Desktop](https://schmitt-nieto.com/blog/azure-stack-hci-azure-virtual-desktop/): Azure Virtual Desktop deployment on Azure Local with prerequisites, architecture and connectivity options.
@@ -50,7 +50,7 @@ Important notes:
 ## Adjacent Technical Articles
 
 - [My Work Environment: Tools and Customizations](https://schmitt-nieto.com/blog/my-work-environment-tools/): Tools and PowerShell customizations used in day-to-day work.
-- [GitHub Tools and Repositories that I use](https://schmitt-nieto.com/blog/github-tools/): Personal overview of useful GitHub tools and repositories.
+- [GitHub Tools and Repositories that I use](https://schmitt-nieto.com/blog/github-tools/): Personal overview of more than 60 community and Microsoft GitHub tools and repositories, each with a short note. Two groups: IAM, UEM and Modern Work (Entra ID, Intune, Conditional Access, Microsoft 365) and Azure and Microsoft (Azure Local, Azure Virtual Desktop, Azure Arc, FinOps, monitoring). Last updated in December 2026.
 - [Creating My Azure Journey Blog: A Step-by-Step Guide](https://schmitt-nieto.com/blog/creating-my-azure-journey-blog/): How this Jekyll and GitHub Pages blog was built and customized.
 - [Chronicloud Series: A Journey through Azure Solutions](https://schmitt-nieto.com/blog/chronicloud-series/): Context and entry point for the Azure solution series.
 
@@ -60,6 +60,8 @@ Important notes:
 - [Awesome Azure Local](https://github.com/schmittnieto/awesome-azure-local): Public curated resource list mirrored by the blog article.
 - [Awesome Azure Virtual Desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop): Public curated Azure Virtual Desktop and Windows 365 resource list mirrored by the blog article.
 - [AzureLocal-Checklist](https://github.com/schmittnieto/AzureLocal-Checklist): Source and item data of the Azure Local Checklist, built into one self-contained HTML file.
+- [AzureLocal-Calculator](https://github.com/schmittnieto/AzureLocal-Calculator): Source of the Azure Local Calculator for storage, CPU and pricing estimates.
+- [nerdio-scripted-actions](https://github.com/schmittnieto/nerdio-scripted-actions): Scripted Actions for Nerdio Manager for Enterprise that back the Nerdio Scripted Actions article.
 - [Blog source repository](https://github.com/schmittnieto/schmittnieto.github.io): Public source for this GitHub Pages site.
 
 ## Optional
