@@ -2,7 +2,7 @@
 title: "Azure Local: AKS and SQL Managed instances" 
 excerpt: "Discover how to deploy AKS and SQL Managed instances on Azure Local, including prerequisites, architecture, deployment steps and connectivity." 
 date: 2025-01-09
-last_modified_at: 2025-11-06
+last_modified_at: 2026-12-14
 categories:
   - Blog
 tags:
@@ -114,8 +114,8 @@ Azure Kubernetes Service (AKS) on Azure Local offers a robust platform for deplo
    - **Advantage**: AKS on Azure Local allows organizations to keep sensitive data within their own data centers, ensuring compliance with regulatory standards.
 
 3. **Integration with Azure Arc-enabled Data Services**:
-   - **Scenario**: Organizations seeking to modernize their data infrastructure by leveraging managed services such as Azure Arc-enabled SQL Managed Instance and Azure Arc-enabled PostgreSQL.
-   - **Advantage**: These services provide cloud-like capabilities, including automated updates and scalability, while data remains on-premises. Notably, Azure Arc-enabled SQL Managed Instance is now generally available, and Azure Arc-enabled PostgreSQL is available in preview.
+   - **Scenario**: Organizations seeking to modernize their data infrastructure with Azure Arc-enabled SQL Managed Instance.
+   - **Advantage**: The service provides cloud-like capabilities, including automated updates and scalability, while data remains on-premises. Azure Arc-enabled SQL Managed Instance is generally available.
 
 4. **Hybrid Machine Learning Deployments**:
    - **Scenario**: Enterprises aiming to deploy machine learning models close to their data sources for training and inference, enhancing performance and data security.
@@ -1113,7 +1113,6 @@ The [pricing for SQLmi](https://azure.microsoft.com/en-us/pricing/details/azure-
 | **General Purpose Tier Azure Hybrid Benefit** | PAYG: `$49.64`<br>1 Year RI: `$40.00`<br>3 Year RI: `$20.01` | Requires existing SQL licenses |
 | **Business Critical License Included** | PAYG: `$373.76`<br>1 Year RI: `$353.76`<br>3 Year RI: `$313.75` | License included |
 | **Business Critical Azure Hybrid Benefit** | PAYG: `$100.01`<br>1 Year RI: `$80.01`<br>3 Year RI: `$40.00` | Requires existing SQL licenses |
-| **PostgreSQL (Preview)** | Free | Preview phase |
 | **Azure Machine Learning** | Free | No additional cost |
 
 ### Deployment Overview
