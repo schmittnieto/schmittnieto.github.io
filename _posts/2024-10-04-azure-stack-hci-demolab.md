@@ -2,7 +2,7 @@
 title: "Azure Local: Demolab"
 excerpt: "Streamline Azure Local deployment on minimal hardware with AzSHCI scripts. Compare solutions and follow step-by-step instructions for efficient development."
 date: 2024-10-04
-last_modified_at: 2026-09-22
+last_modified_at: 2026-12-17
 categories:
   - Blog
 tags:
@@ -448,7 +448,7 @@ This process takes approximately **10 minutes**. The script will:
 
 ### 10. Understand Extension Installation
 
-Arc registration prepares the node for deployment. Both the portal wizard and the Terraform path install the four required Azure Local extensions themselves, so no pre-staging script is needed. Continue to cluster deployment after registration, then inspect extension status if validation fails:
+Arc registration prepares the node for deployment. Both the portal wizard and the Terraform path install the four required Azure Local extensions themselves, so no pre-staging script is needed. The portal does it when you add the node to the deployment in Step 11. Continue to cluster deployment after registration, then inspect extension status if validation fails:
 
 - Go to the Azure Portal.
 - Navigate to the Azure Arc machines.
@@ -477,7 +477,8 @@ Once the node is Arc-registered, follow the portal path below or use the Terrafo
    - Use the Azure Portal for initial cluster registration: [Azure Local Deployment via Portal](https://learn.microsoft.com/en-us/azure-stack/hci/deploy/deploy-via-portal?wt.mc_id=MVP_579217)
 
    - **Extension Installation**
-     - Since April 2025, extensions must be installed manually during the cluster deployment. To do this, simply select the nodes and click the Install extensions button:
+     - The portal installs the Arc extensions automatically after you add the nodes on the **Basics** tab. This takes several minutes, so refresh the page until every node shows **Ready** and then click **Validate selected machines**.
+     - Use the **Install extensions** button only if the validation fails with a wrong extension version, then validate again:
 <a href="/assets/img/post/2024-10-04-azure-stack-hci-demolab/2503.png" target="_blank">
   <img src="/assets/img/post/2024-10-04-azure-stack-hci-demolab/2503.png" alt="Extension Installation" style="border: 2px solid grey;">
 </a>
