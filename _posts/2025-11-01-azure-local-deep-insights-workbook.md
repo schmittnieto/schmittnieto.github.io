@@ -2,6 +2,7 @@
 title: "Azure Local Deep Insights Workbook"
 excerpt: "A practical workbook for Azure Local that extends Insights with guest VM visibility, richer performance counters, and easy deployment."
 date: 2025-10-31
+last_modified_at: 2026-12-24
 categories:
   - Blog
 tags:
@@ -118,10 +119,10 @@ These events capture VM lifecycle from the Hyper-V view. The workbook uses them 
 In your DCR open **Data sources > Performance Counters > Custom** and add the counters below to chart per VM CPU and hypervisor time.
 
 ```text
-\Hyper-V Hypervisor Virtual Processor()% Guest Run Time
-\Hyper-V Hypervisor Virtual Processor()% Total Run Time
-\Hyper-V Hypervisor Virtual Processor(*)% Hypervisor Run Time
-\Hyper-V Hypervisor Logical Processor(_Total)% Total Run Time
+\Hyper-V Hypervisor Virtual Processor(*)\% Guest Run Time
+\Hyper-V Hypervisor Virtual Processor(*)\% Total Run Time
+\Hyper-V Hypervisor Virtual Processor(*)\% Hypervisor Run Time
+\Hyper-V Hypervisor Logical Processor(_Total)\% Total Run Time
 ```
 
 <a href="/assets/img/post/2025-10-31-azure-local-deep-insights/CPUPerformanceCounters.webp" target="_blank">
