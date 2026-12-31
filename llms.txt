@@ -73,3 +73,4 @@ Important notes:
 - [Welcome to My Azure Journey](https://schmitt-nieto.com/blog/welcome-to-my-blog/): Introductory post explaining the purpose of the blog.
 - [Reflecting on 2024 and Goals for 2025](https://schmitt-nieto.com/blog/new-year/): Personal yearly recap.
 - [Reflecting on 2025 and Goals for 2026](https://schmitt-nieto.com/blog/year-recap-2025/): Personal yearly recap.
+- [Reflecting on 2026 and Goals for 2027](https://schmitt-nieto.com/blog/year-recap-2026/): Personal yearly recap.
